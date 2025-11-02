@@ -1,0 +1,45 @@
+body {
+    background-color: #2E3B65;
+}
+.word-container {
+    box-shadow: 0 5px 25px rgb(0, 0, 0,0.25);
+    width: 900px;
+}
+.count-items {
+    padding: 35px 110px;
+}
+.item {
+    position: relative;
+}
+.item:not(:first-child)::before {
+    content: "";
+    position: absolute;
+    background-color: #cacaca;
+    width: 1px;
+    height: 100%;
+    left: -25px;
+}
+p {
+    letter-spacing: 0.5px;
+    color: #7c7c7c;
+}
+.line {
+    background-color: #cacaca;
+    width: 90%;
+    height: 1px;
+}
+.text-container {
+    padding: 30px 35px;
+}
+textarea {
+    height: 400px;
+    resize: none;
+    border: none;
+    outline: none;
+    line-height: 28px;
+}
+/*      
+8D9FC6
+E1C5DC
+F4E0D5
+*/
